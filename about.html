@@ -1,3 +1,96 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About SecureVault</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body>
-<header><a class="brand" href="/">🔐 SecureVault</a><nav><a href="/">Analyzer</a><a href="/about">About</a></nav></header><main><section class="hero"><p class="eyebrow">PROJECT OVERVIEW</p><h1>About <span>SecureVault</span></h1><p>A simple password security awareness application.</p></section>
-<section class="panel"><h2>Problem statement</h2><p>Weak or reused passwords can make online accounts easier to compromise.</p><h2>Proposed solution</h2><p>SecureVault checks basic password characteristics and gives improvement suggestions. It does not store passwords or check breached-password databases.</p><h2>Technology</h2><ul><li>Python and Flask – backend</li><li>HTML, CSS and JavaScript – interface</li><li>Rule-based checks – analysis</li></ul><h2>Future scope</h2><ul><li>Add a reputable password-strength estimator.</li><li>Add a local password generator.</li><li>Include multi-factor authentication learning material.</li><li>Conduct security and privacy testing before deployment.</li></ul></section><p class="note">Do not use this prototype to assess passwords protecting real accounts.</p></main><footer>SecureVault • Student Cybersecurity Project</footer></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About SecureVault</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <a class="brand" href="/">🔐 SecureVault</a>
+
+        <nav>
+            <a href="/">Analyzer</a>
+            <a href="/about">About</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+
+            <h1>
+                About <span>SecureVault</span>
+            </h1>
+
+            <p>
+                A simple password security awareness application.
+            </p>
+
+        </section>
+
+        <!-- Project Information -->
+        <section class="panel">
+
+            <h2>Problem Statement</h2>
+
+            <p>
+                Weak or reused passwords can make online accounts
+                easier to compromise.
+            </p>
+
+            <h2>Proposed Solution</h2>
+
+            <p>
+                SecureVault checks basic password characteristics
+                and gives improvement suggestions. It does not
+                store passwords or check breached-password databases.
+            </p>
+
+            <h2>Technology</h2>
+
+            <ul>
+                <li>Python and Flask – backend</li>
+                <li>HTML, CSS and JavaScript – interface</li>
+                <li>Rule-based checks – analysis</li>
+            </ul>
+
+            <h2>Future Scope</h2>
+
+            <ul>
+                <li>Add a reputable password-strength estimator.</li>
+                <li>Add a local password generator.</li>
+                <li>Include multi-factor authentication learning material.</li>
+                <li>Conduct security and privacy testing before deployment.</li>
+            </ul>
+
+        </section>
+
+        <!-- Security Note -->
+        <p class="note">
+            Do not use this prototype to assess passwords
+            protecting real accounts.
+        </p>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        SecureVault • Student Cybersecurity Project
+    </footer>
+
+</body>
+
+</html>
