@@ -1,0 +1,274 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+/* Global Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #101022;
+    color: #f1f0ff;
+    font: 16px Inter, Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    height: 72px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #17172d;
+    border-bottom: 1px solid #343252;
+}
+
+/* Brand */
+.brand {
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    color: #c4c1df;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Main Section */
+main {
+    width: min(900px, 90%);
+    margin: 55px auto;
+}
+
+/* Hero Section */
+.hero {
+    margin-bottom: 28px;
+}
+
+.eyebrow {
+    color: #a99cff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 60px);
+    line-height: 1.1;
+    margin: 10px 0;
+}
+
+.hero h1 span {
+    color: #a99cff;
+}
+
+.hero p,
+.panel p {
+    color: #bbb9d4;
+}
+
+/* Panels and Results */
+.panel,
+.result,
+.cards article {
+    background: #20203c;
+    border: 1px solid #39385d;
+    border-radius: 16px;
+    padding: 24px;
+    margin: 22px 0;
+}
+
+/* Form Labels */
+.panel label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* Input Row */
+.inputrow {
+    display: flex;
+    gap: 9px;
+}
+
+.inputrow input {
+    flex: 1;
+    min-width: 0;
+    background: #14142a;
+    border: 1px solid #4b4971;
+    border-radius: 9px;
+    padding: 14px;
+    color: white;
+}
+
+.inputrow button {
+    border: 0;
+    border-radius: 9px;
+    background: #a99cff;
+    color: #19152e;
+    font-weight: 800;
+    padding: 0 18px;
+    cursor: pointer;
+}
+
+.inputrow .secondary {
+    background: #3a385b;
+    color: white;
+}
+
+/* Small Text */
+small,
+.note {
+    color: #a5a2c2;
+    font-size: 12px;
+}
+
+/* Result Heading */
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.head h2 {
+    margin: 0;
+}
+
+/* Score */
+.score {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.score small {
+    display: block;
+}
+
+/* Progress Meter */
+.meter {
+    height: 9px;
+    background: #111126;
+    border-radius: 20px;
+    margin: 18px 0;
+    overflow: hidden;
+}
+
+.meter span {
+    display: block;
+    height: 100%;
+    background: #a99cff;
+}
+
+/* Checklist */
+.checks {
+    list-style: none;
+    padding: 0;
+}
+
+.checks li {
+    padding: 8px 0;
+    border-bottom: 1px solid #39385d;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Status Colors */
+.yes {
+    color: #65d6a9;
+}
+
+.no {
+    color: #ff8792;
+}
+
+.weak {
+    border-color: #d56b78;
+}
+
+.moderate {
+    border-color: #d6ad55;
+}
+
+.strong {
+    border-color: #5abf9b;
+}
+
+/* Advice Section */
+.advice {
+    background: #15152b;
+    padding: 14px;
+    border-radius: 10px;
+}
+
+/* Cards Section */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.cards article {
+    margin: 0;
+}
+
+.cards p {
+    color: #bbb9d4;
+    font-size: 13px;
+}
+
+/* Footer Note */
+.note {
+    text-align: center;
+    margin: 25px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    border-top: 1px solid #343252;
+    padding: 22px;
+    color: #9996b8;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 620px) {
+    header {
+        padding: 0 5%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    main {
+        margin: 35px auto;
+    }
+
+    .inputrow {
+        flex-wrap: wrap;
+    }
+
+    .inputrow input {
+        flex-basis: 100%;
+    }
+
+    .inputrow button {
+        padding: 13px;
+        flex: 1;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
